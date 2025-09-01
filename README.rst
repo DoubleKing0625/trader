@@ -7,9 +7,14 @@ trader
 INSTALL
 =======
 
-先装talib的C库，再用pip装依赖。
+先装talib的C库, mysql的C库, 再用pip装依赖.
+    brew install ta-lib
 
-修改 mysql 配置文件 /etc/my.cnf.d/server.cnf ，增加如下配置:
+    brew install mysql-client pkg-config
+
+    export PKG_CONFIG_PATH="/opt/homebrew/opt/mysql-client/lib/pkgconfig"
+
+修改 mysql 配置文件 /etc/my.cnf.d/server.cnf , 增加如下配置:
 
     [mysqld]
 
